@@ -1049,6 +1049,8 @@ while true; do
     printf "${GREEN} 13) ${NC} Pasarguard Node Install ${NC}\n"
     printf "${GREEN} 14) ${NC} Hawshemi LinuxOptimizer ${NC}\n"
     printf "${GREEN} 15) ${NC} Hetzner anti abuse for pg-node ${NC}\n"
+    printf "${GREEN} 16) ${NC} pg-node auto restart every night ${NC}\n"
+    printf "${GREEN} 17) ${NC} pin hosts ${NC}\n"
     echo && echo -e "\e[93m+-----------------------------------------------+\e[0m" 
     echo && printf "${GREEN} E) ${NC} Exit the menu${NC}\n"
     echo && echo -ne "${GREEN}Select an option: ${NC}"
@@ -1115,6 +1117,12 @@ while true; do
             ;;
         15)
             bash <(curl -s https://raw.githubusercontent.com/xmohammad1/pgnode_antiabuse/refs/heads/main/v2.sh)
+            ;;
+        16)
+            bash <(curl -fsSL https://raw.githubusercontent.com/xmohammad1/pg-node-auto-restart/main/pg-node-auto-restart.sh) install
+            ;;
+        17)
+            bash <(curl -fsSL https://raw.githubusercontent.com/xmohammad1/pin-hosts/main/pin-hosts.sh) install
             ;;
         E|e)
             echo && echo -e "$RED Exiting...$NC"
